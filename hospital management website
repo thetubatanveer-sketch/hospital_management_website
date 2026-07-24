@@ -1,0 +1,126 @@
+🏥 Hospital Management Website
+
+A modern, responsive **Hospital Management Website** built using **HTML, CSS, and JavaScript**. This project provides users with an easy way to explore hospital services, learn about doctors, book appointments, and access healthcare information through a clean and user-friendly interface.
+
+---
+
+ 🚀 Features
+
+* 🏠 Home Page with Hero Banner
+* 🏥 About Hospital Section
+* 🩺 Departments (6 Medical Departments)
+* 👨‍⚕️ Doctors Section (6 Doctor Profiles)
+* 📅 Appointment Booking Form
+* 💊 Health Packages
+* ⭐ Patient Reviews
+* ❓ Frequently Asked Questions (FAQs)
+* 📞 Contact Us Section
+* 📄 Footer
+
+---
+
+ ✨ JavaScript Features
+
+* 🍔 Responsive Hamburger Menu
+* 🌙 Dark/Light Mode Toggle
+* ✅ Appointment Form Validation
+* 🔍 Department Search Filter
+* ❓ FAQ Accordion
+* 🎞️ Testimonial Slider
+* ⬆️ Scroll-to-Top Button
+* 📌 Sticky Navigation Bar
+* 🌊 Smooth Scrolling
+* 🎯 Active Navigation Highlight
+
+---
+
+## 🛠️ Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript (ES6)
+* Font Awesome Icons
+* Google Fonts (Poppins)
+
+---
+
+
+
+```
+
+
+---
+
+ Responsive Design
+
+The website is fully responsive and optimized for:
+
+* 💻 Desktop
+* 📱 Mobile
+* 📟 Tablet
+
+---
+
+ UI Highlights
+
+* Modern Hospital Theme
+* Attractive Animations
+* Hover Effects
+* Professional Layout
+* Responsive Cards
+* Clean Navigation
+* User-Friendly Interface
+
+---
+
+ Website Sections
+
+* Home
+* About Hospital
+* Departments
+* Doctors
+* Appointment Booking
+* Health Packages
+* Patient Reviews
+* FAQs
+* Contact Us
+* Footer
+
+---
+
+ How to Run the Project
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Open `index.html` in any modern web browser.
+
+Alternatively, if you have **Live Server** installed in Visual Studio Code:
+
+1. Open the project folder in VS Code.
+2. Right-click on `index.html`.
+3. Select **Open with Live Server**.
+
+---
+
+Learning Objectives
+
+This project demonstrates:
+
+* Semantic HTML structure
+* Responsive CSS layouts
+* JavaScript DOM manipulation
+* Form validation
+* Interactive UI components
+* Responsive web design
+* Front-end development best practices
+
+---
+
+ Author
+
+Tooba Tanveer
+
+Computer Science Student
+
+
+This project is created for educational purposes and may be used for learning and practice.
