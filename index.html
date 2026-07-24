@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Northbridge Digital — Infrastructure, Software &amp; Security</title>
+<meta name="description" content="Northbridge Digital builds and runs the systems behind growing companies: cloud infrastructure, custom software, security, and managed support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-wrap">
+    <a href="#home" class="brand">
+      <span class="brand-mark">N/</span>
+      <span class="brand-name">Northbridge<span class="brand-dim">Digital</span></span>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav">
+      <ul>
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#team" class="nav-link">Team</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark and light mode" title="Toggle theme">
+        <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2.4M12 19.1v2.4M4.4 4.4l1.7 1.7M17.9 17.9l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.4 19.6l1.7-1.7M17.9 6.1l1.7-1.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HOME / HERO ============ -->
+  <section id="home" class="section hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">// systems that stay up</p>
+        <h1>We build the <span class="accent">infrastructure</span> your product runs on.</h1>
+        <p class="hero-sub">Northbridge Digital is a full-stack IT partner: cloud architecture, custom software, security, and the 3am pager duty — so your team can ship instead of firefight.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Start a project</a>
+          <a href="#services" class="btn btn-ghost">See what we do</a>
+        </div>
+        <dl class="hero-stats">
+          <div><dt>99.98%</dt><dd>avg. client uptime</dd></div>
+          <div><dt>120+</dt><dd>systems shipped</dd></div>
+          <div><dt>11</dt><dd>years in production</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+            <span class="terminal-title">nbd@ops:~</span>
+          </div>
+          <div class="terminal-body">
+            <p class="term-line"><span class="prompt">$</span> <span class="typed" id="typedLine"></span><span class="cursor">&#9608;</span></p>
+            <p class="term-out" id="termOut1"></p>
+            <p class="term-out" id="termOut2"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-label">
+        <p class="eyebrow">// about us</p>
+        <h2>Built by engineers who've been on call.</h2>
+      </div>
+      <div class="about-body">
+        <p>Northbridge Digital started in 2015 as a two-person server-repair outfit and grew into a full IT partner for teams that can't afford downtime. We still work the way we did on day one: small senior teams, direct access to the people doing the work, no account-manager layer between you and your infrastructure.</p>
+        <p>Today we design cloud environments, write the software that runs on them, secure the perimeter, and staff the support desk that keeps it all breathing — for startups shipping their first product and for enterprises replatforming decades of legacy systems.</p>
+        <div class="about-pillars">
+          <div class="pillar"><span class="pillar-num">01</span><p>Senior engineers on every account, not a rotating support queue.</p></div>
+          <div class="pillar"><span class="pillar-num">02</span><p>Fixed-scope statements of work — no surprise change orders.</p></div>
+          <div class="pillar"><span class="pillar-num">03</span><p>Documentation and runbooks handed over, so you never depend on us to understand your own stack.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">// services</p>
+        <h2>Four disciplines. One accountable team.</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="srv-code">SRV-01</span>
+          <h3>Cloud Infrastructure</h3>
+          <p>AWS, Azure, and GCP environments designed for the traffic you'll have in a year, not just the traffic you have today. Provisioning, autoscaling, and cost control included.</p>
+          <ul class="srv-tags"><li>Terraform</li><li>Kubernetes</li><li>CI/CD</li></ul>
+        </article>
+
+        <article class="service-card">
+          <span class="srv-code">SRV-02</span>
+          <h3>Custom Software</h3>
+          <p>Web apps, internal tools, and APIs built for the way your team actually works, with a codebase your future hires will thank you for.</p>
+          <ul class="srv-tags"><li>Web Apps</li><li>APIs</li><li>Integrations</li></ul>
+        </article>
+
+        <article class="service-card">
+          <span class="srv-code">SRV-03</span>
+          <h3>Cybersecurity</h3>
+          <p>Penetration testing, access audits, and incident response plans that hold up when it actually matters — not just a checklist for compliance season.</p>
+          <ul class="srv-tags"><li>Audits</li><li>Pen Testing</li><li>Compliance</li></ul>
+        </article>
+
+        <article class="service-card">
+          <span class="srv-code">SRV-04</span>
+          <h3>Managed Support</h3>
+          <p>24/7 monitoring and a real human on the pager, with response times written into the contract, not left to good intentions.</p>
+          <ul class="srv-tags"><li>Monitoring</li><li>Helpdesk</li><li>On-call</li></ul>
+        </article>
+
+        <article class="service-card">
+          <span class="srv-code">SRV-05</span>
+          <h3>Data &amp; Analytics</h3>
+          <p>Pipelines and dashboards that turn scattered logs and tables into decisions your team can actually act on.</p>
+          <ul class="srv-tags"><li>ETL</li><li>Warehousing</li><li>BI Dashboards</li></ul>
+        </article>
+
+        <article class="service-card">
+          <span class="srv-code">SRV-06</span>
+          <h3>IT Consulting</h3>
+          <p>Independent architecture reviews and technology roadmaps for teams deciding what to build, buy, or retire next.</p>
+          <ul class="srv-tags"><li>Roadmaps</li><li>Reviews</li><li>Vendor Strategy</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section id="portfolio" class="section portfolio">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">// portfolio</p>
+        <h2>Recent work, in production.</h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <article class="case-card">
+          <div class="case-top">
+            <span class="case-tag">Fintech</span>
+            <span class="case-year">2025</span>
+          </div>
+          <h3>Ledgerline Payments Migration</h3>
+          <p>Replatformed a legacy payments core onto Kubernetes with zero missed transactions during cutover.</p>
+          <div class="case-metrics">
+            <div><strong>0</strong><span>failed txns</span></div>
+            <div><strong>−42%</strong><span>infra cost</span></div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top">
+            <span class="case-tag">Healthcare</span>
+            <span class="case-year">2024</span>
+          </div>
+          <h3>Meridian Health Patient Portal</h3>
+          <p>HIPAA-compliant patient portal serving 40,000+ monthly logins, built from the ground up.</p>
+          <div class="case-metrics">
+            <div><strong>40k+</strong><span>monthly users</span></div>
+            <div><strong>99.99%</strong><span>uptime</span></div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top">
+            <span class="case-tag">Retail</span>
+            <span class="case-year">2024</span>
+          </div>
+          <h3>Harlow &amp; Finch Storefront Rebuild</h3>
+          <p>Rebuilt a Black-Friday-critical storefront to withstand 12x traffic spikes without a single outage.</p>
+          <div class="case-metrics">
+            <div><strong>12x</strong><span>peak traffic</span></div>
+            <div><strong>1.2s</strong><span>load time</span></div>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top">
+            <span class="case-tag">Logistics</span>
+            <span class="case-year">2023</span>
+          </div>
+          <h3>Cartwright Fleet Ops Dashboard</h3>
+          <p>Real-time fleet analytics pipeline consolidating six legacy data sources into one live dashboard.</p>
+          <div class="case-metrics">
+            <div><strong>6→1</strong><span>data sources</span></div>
+            <div><strong>3s</strong><span>data latency</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section id="team" class="section team">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">// team</p>
+        <h2>Small team. No account managers.</h2>
+      </div>
+
+      <div class="team-grid">
+        <article class="team-card">
+          <div class="avatar" style="--av-a:#5EEAD4;--av-b:#22314f;">AK</div>
+          <h3>Amara Khan</h3>
+          <p class="role">Founder &amp; Principal Architect</p>
+          <p class="bio">Leads cloud architecture engagements and has designed infrastructure for three payment processors.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar" style="--av-a:#F59E0B;--av-b:#2a2313;">DR</div>
+          <h3>Diego Ramos</h3>
+          <p class="role">Head of Security</p>
+          <p class="bio">Former red-team lead; runs every audit and incident response plan we ship.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar" style="--av-a:#7C9EFF;--av-b:#1c2440;">SN</div>
+          <h3>Sofia Novak</h3>
+          <p class="role">Lead Software Engineer</p>
+          <p class="bio">Builds the custom platforms and APIs at the center of our client work.</p>
+        </article>
+
+        <article class="team-card">
+          <div class="avatar" style="--av-a:#F97066;--av-b:#3a1f1c;">JT</div>
+          <h3>Jonah Torres</h3>
+          <p class="role">Support &amp; Reliability Lead</p>
+          <p class="bio">Owns the on-call rotation and monitoring stack for every managed account.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-intro">
+        <p class="eyebrow">// contact us</p>
+        <h2>Tell us what's breaking, or what you're building.</h2>
+        <p class="hero-sub">We reply within one business day. If it's urgent and you're already a client, use the support line in your onboarding doc instead of this form.</p>
+        <ul class="contact-details">
+          <li><span>Email</span> hello@northbridgedigital.example</li>
+          <li><span>Phone</span> +1 (555) 019-2044</li>
+          <li><span>Office</span> 480 Foundry St, Suite 300, Austin, TX</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="fullName">Full name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Jordan Blake" autocomplete="name">
+          <span class="field-error" id="err-fullName"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" placeholder="jordan@company.com" autocomplete="email">
+          <span class="field-error" id="err-email"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option value="">Select a topic</option>
+            <option value="new-project">New project</option>
+            <option value="support">Support / existing client</option>
+            <option value="security">Security concern</option>
+            <option value="other">Something else</option>
+          </select>
+          <span class="field-error" id="err-subject"></span>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="A few details about your project or issue..."></textarea>
+          <span class="field-error" id="err-message"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Send message</button>
+        <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="brand">
+        <span class="brand-mark">N/</span>
+        <span class="brand-name">Northbridge<span class="brand-dim">Digital</span></span>
+      </a>
+      <p>Infrastructure, software, and security for teams that can't afford downtime.</p>
+    </div>
+
+    <nav class="footer-col">
+      <h4>Navigate</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li>Cloud Infrastructure</li>
+        <li>Custom Software</li>
+        <li>Cybersecurity</li>
+        <li>Managed Support</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="#">LinkedIn</a></li>
+        <li><a href="#">GitHub</a></li>
+        <li><a href="#">X / Twitter</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Northbridge Digital. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" type="button" aria-label="Scroll to top">
+  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
